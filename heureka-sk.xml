@@ -612,8 +612,8 @@
 <SHOPITEM>
 <ITEM_ID>CV-MER-LILA-M</ITEM_ID>
 <ITEMGROUP_ID>CV-MER-LILA</ITEMGROUP_ID>
-<PRODUCTNAME>Vačice Celoročný merino spací vak - Lila 2.0 - 1.5 - 2 TOG - veľkosť M</PRODUCTNAME>
-<PRODUCT>Vačice Celoročný merino spací vak - Lila 2.0 - 1.5 - 2 TOG - veľkosť M</PRODUCT>
+<PRODUCTNAME>Vačice Celoročný merino spací vak - Lila II. - TOG 1.5-2 - veľkosť M</PRODUCTNAME>
+<PRODUCT>Vačice Celoročný merino spací vak - Lila II. - TOG 1.5-2 - veľkosť M</PRODUCT>
 <DESCRIPTION><![CDATA[Bábätko sa v noci neodkryje, nepotí sa ani nemrzne. Merino udrží stálu teplotu, takže spí pokojnejšie v bežne vykúrenej izbe po celý rok.]]></DESCRIPTION>
 <URL>https://www.vacice.sk/celorocny-merino-spaci-vak-lila/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=M</URL>
 <IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/celorocny-merino-spaci-vak-lila-829.jpg?ft=1788431807&amp;nwtrmrk=1</IMGURL>
@@ -627,6 +627,7 @@
 <MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
 <CATEGORYTEXT>Heureka.sk | Detský tovar | Vybavenie detskej izby | Detské spacie vaky a zavinovačky</CATEGORYTEXT>
 <PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>M</VAL></PARAM>
+<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>lila ii.</VAL></PARAM>
 <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>lyocell</VAL></PARAM>
 <DELIVERY_DATE>0</DELIVERY_DATE>
 <DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
@@ -636,8 +637,8 @@
 <SHOPITEM>
 <ITEM_ID>CV-MER-LILA-L</ITEM_ID>
 <ITEMGROUP_ID>CV-MER-LILA</ITEMGROUP_ID>
-<PRODUCTNAME>Vačice Celoročný merino spací vak - Lila 2.0 - 1.5 - 2 TOG - veľkosť L</PRODUCTNAME>
-<PRODUCT>Vačice Celoročný merino spací vak - Lila 2.0 - 1.5 - 2 TOG - veľkosť L</PRODUCT>
+<PRODUCTNAME>Vačice Celoročný merino spací vak - Lila II. - TOG 1.5-2 - veľkosť L</PRODUCTNAME>
+<PRODUCT>Vačice Celoročný merino spací vak - Lila II. - TOG 1.5-2 - veľkosť L</PRODUCT>
 <DESCRIPTION><![CDATA[Bábätko sa v noci neodkryje, nepotí sa ani nemrzne. Merino udrží stálu teplotu, takže spí pokojnejšie v bežne vykúrenej izbe po celý rok.]]></DESCRIPTION>
 <URL>https://www.vacice.sk/celorocny-merino-spaci-vak-lila/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=L</URL>
 <IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/celorocny-merino-spaci-vak-lila-829.jpg?ft=1788431807&amp;nwtrmrk=1</IMGURL>
@@ -651,6 +652,7 @@
 <MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
 <CATEGORYTEXT>Heureka.sk | Detský tovar | Vybavenie detskej izby | Detské spacie vaky a zavinovačky</CATEGORYTEXT>
 <PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>L</VAL></PARAM>
+<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>lila ii.</VAL></PARAM>
 <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>lyocell</VAL></PARAM>
 <DELIVERY_DATE>3</DELIVERY_DATE>
 <DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
@@ -660,8 +662,8 @@
 <SHOPITEM>
 <ITEM_ID>CV-MER-LILA-S</ITEM_ID>
 <ITEMGROUP_ID>CV-MER-LILA</ITEMGROUP_ID>
-<PRODUCTNAME>Vačice Celoročný merino spací vak - Lila 2.0 - 1.5 - 2 TOG - veľkosť S</PRODUCTNAME>
-<PRODUCT>Vačice Celoročný merino spací vak - Lila 2.0 - 1.5 - 2 TOG - veľkosť S</PRODUCT>
+<PRODUCTNAME>Vačice Celoročný merino spací vak - Lila II. - TOG 1.5-2 - veľkosť S</PRODUCTNAME>
+<PRODUCT>Vačice Celoročný merino spací vak - Lila II. - TOG 1.5-2 - veľkosť S</PRODUCT>
 <DESCRIPTION><![CDATA[Bábätko sa v noci neodkryje, nepotí sa ani nemrzne. Merino udrží stálu teplotu, takže spí pokojnejšie v bežne vykúrenej izbe po celý rok.]]></DESCRIPTION>
 <URL>https://www.vacice.sk/celorocny-merino-spaci-vak-lila/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=S</URL>
 <IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/celorocny-merino-spaci-vak-lila-829.jpg?ft=1788431807&amp;nwtrmrk=1</IMGURL>
@@ -675,6 +677,7 @@
 <MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
 <CATEGORYTEXT>Heureka.sk | Detský tovar | Vybavenie detskej izby | Detské spacie vaky a zavinovačky</CATEGORYTEXT>
 <PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>S</VAL></PARAM>
+<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>lila ii.</VAL></PARAM>
 <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>lyocell</VAL></PARAM>
 <DELIVERY_DATE>0</DELIVERY_DATE>
 <DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
@@ -684,8 +687,8 @@
 <SHOPITEM>
 <ITEM_ID>CV-MER-LILA-XL</ITEM_ID>
 <ITEMGROUP_ID>CV-MER-LILA</ITEMGROUP_ID>
-<PRODUCTNAME>Vačice Celoročný merino spací vak - Lila 2.0 - 1.5 - 2 TOG - veľkosť XL</PRODUCTNAME>
-<PRODUCT>Vačice Celoročný merino spací vak - Lila 2.0 - 1.5 - 2 TOG - veľkosť XL</PRODUCT>
+<PRODUCTNAME>Vačice Celoročný merino spací vak - Lila II. - TOG 1.5-2 - veľkosť XL</PRODUCTNAME>
+<PRODUCT>Vačice Celoročný merino spací vak - Lila II. - TOG 1.5-2 - veľkosť XL</PRODUCT>
 <DESCRIPTION><![CDATA[Bábätko sa v noci neodkryje, nepotí sa ani nemrzne. Merino udrží stálu teplotu, takže spí pokojnejšie v bežne vykúrenej izbe po celý rok.]]></DESCRIPTION>
 <URL>https://www.vacice.sk/celorocny-merino-spaci-vak-lila/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=XL</URL>
 <IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/celorocny-merino-spaci-vak-lila-829.jpg?ft=1788431807&amp;nwtrmrk=1</IMGURL>
@@ -699,6 +702,7 @@
 <MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
 <CATEGORYTEXT>Heureka.sk | Detský tovar | Vybavenie detskej izby | Detské spacie vaky a zavinovačky</CATEGORYTEXT>
 <PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>XL</VAL></PARAM>
+<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>lila ii.</VAL></PARAM>
 <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>lyocell</VAL></PARAM>
 <DELIVERY_DATE>3</DELIVERY_DATE>
 <DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>0.00</DELIVERY_PRICE><DELIVERY_PRICE_COD>1.50</DELIVERY_PRICE_COD></DELIVERY>
