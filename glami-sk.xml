@@ -337,7 +337,7 @@
 <PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>INT</VAL></PARAM>
 <PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>cream</VAL></PARAM>
 <PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
-<DELIVERY_DATE>5</DELIVERY_DATE>
+<DELIVERY_DATE>0</DELIVERY_DATE>
 <GTIN>745314676038</GTIN>
 </SHOPITEM>
 <SHOPITEM>
@@ -450,7 +450,7 @@
 <PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>INT</VAL></PARAM>
 <PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>eucalyptus</VAL></PARAM>
 <PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>bavlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
-<DELIVERY_DATE>0</DELIVERY_DATE>
+<DELIVERY_DATE>5</DELIVERY_DATE>
 <GTIN>745314676359</GTIN>
 </SHOPITEM>
 <SHOPITEM>
@@ -535,7 +535,7 @@
 <PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>S</VAL></PARAM>
 <PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>INT</VAL></PARAM>
 <PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
-<DELIVERY_DATE>5</DELIVERY_DATE>
+<DELIVERY_DATE>0</DELIVERY_DATE>
 <GTIN>8586029950790</GTIN>
 </SHOPITEM>
 <SHOPITEM>
@@ -1977,7 +1977,7 @@
 <SHOPITEM>
 <ITEM_ID>DAM-KSET-LILA-L</ITEM_ID>
 <ITEMGROUP_ID>DAM-KSET-LILA</ITEMGROUP_ID>
-<PRODUCTNAME>Dámsky set s krátkymi nohavicami - Lila 2.0</PRODUCTNAME>
+<PRODUCTNAME>Dámsky set s krátkymi nohavicami - Lila II.</PRODUCTNAME>
 <DESCRIPTION><![CDATA[Potrebujete sa cítiť pohodlne doma, na ihrisku, v práci, či na nákupoch? Máme novú edíciu dámskych setov. Pre pohodlné nosenie či na doma, či na von. Voľný vzdušný strih, ktorý zakryje čo má zakryť, s gumičkou v páse a s decentnou výšivkou. Veľkosti od XS - XL. Ušité zo 100% bavlny u nás v dielničke.]]></DESCRIPTION>
 <URL>https://www.vacice.sk/damsky-set-lila/</URL>
 <IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/damsky-set-lila-830.jpg?ft=1747399096&amp;nwtrmrk=1</IMGURL>
@@ -1995,6 +1995,7 @@
 <CATEGORYTEXT>Glami.sk | Dámske oblečenie a obuv | Dámske oblečenie | Dámska nočná bielizeň | Dámske pyžamá | Dámske kraťasové pyžamá</CATEGORYTEXT>
 <PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>L</VAL></PARAM>
 <PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>INT</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>lila ii.</VAL></PARAM>
 <PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>bavlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
 <DELIVERY_DATE>0</DELIVERY_DATE>
 <GTIN>8586029951759</GTIN>
@@ -2002,7 +2003,7 @@
 <SHOPITEM>
 <ITEM_ID>DAM-KSET-LILA-XL</ITEM_ID>
 <ITEMGROUP_ID>DAM-KSET-LILA</ITEMGROUP_ID>
-<PRODUCTNAME>Dámsky set s krátkymi nohavicami - Lila 2.0</PRODUCTNAME>
+<PRODUCTNAME>Dámsky set s krátkymi nohavicami - Lila II.</PRODUCTNAME>
 <DESCRIPTION><![CDATA[Potrebujete sa cítiť pohodlne doma, na ihrisku, v práci, či na nákupoch? Máme novú edíciu dámskych setov. Pre pohodlné nosenie či na doma, či na von. Voľný vzdušný strih, ktorý zakryje čo má zakryť, s gumičkou v páse a s decentnou výšivkou. Veľkosti od XS - XL. Ušité zo 100% bavlny u nás v dielničke.]]></DESCRIPTION>
 <URL>https://www.vacice.sk/damsky-set-lila/</URL>
 <IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/damsky-set-lila-830.jpg?ft=1747399096&amp;nwtrmrk=1</IMGURL>
@@ -2020,6 +2021,7 @@
 <CATEGORYTEXT>Glami.sk | Dámske oblečenie a obuv | Dámske oblečenie | Dámska nočná bielizeň | Dámske pyžamá | Dámske kraťasové pyžamá</CATEGORYTEXT>
 <PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>XL</VAL></PARAM>
 <PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>INT</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>lila ii.</VAL></PARAM>
 <PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>bavlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
 <DELIVERY_DATE>0</DELIVERY_DATE>
 <GTIN>8586029951780</GTIN>
@@ -2027,7 +2029,7 @@
 <SHOPITEM>
 <ITEM_ID>DAM-KSET-LILA-XS</ITEM_ID>
 <ITEMGROUP_ID>DAM-KSET-LILA</ITEMGROUP_ID>
-<PRODUCTNAME>Dámsky set s krátkymi nohavicami - Lila 2.0</PRODUCTNAME>
+<PRODUCTNAME>Dámsky set s krátkymi nohavicami - Lila II.</PRODUCTNAME>
 <DESCRIPTION><![CDATA[Potrebujete sa cítiť pohodlne doma, na ihrisku, v práci, či na nákupoch? Máme novú edíciu dámskych setov. Pre pohodlné nosenie či na doma, či na von. Voľný vzdušný strih, ktorý zakryje čo má zakryť, s gumičkou v páse a s decentnou výšivkou. Veľkosti od XS - XL. Ušité zo 100% bavlny u nás v dielničke.]]></DESCRIPTION>
 <URL>https://www.vacice.sk/damsky-set-lila/</URL>
 <IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/damsky-set-lila-830.jpg?ft=1747399096&amp;nwtrmrk=1</IMGURL>
@@ -2045,6 +2047,7 @@
 <CATEGORYTEXT>Glami.sk | Dámske oblečenie a obuv | Dámske oblečenie | Dámska nočná bielizeň | Dámske pyžamá | Dámske kraťasové pyžamá</CATEGORYTEXT>
 <PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>XS</VAL></PARAM>
 <PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>INT</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>lila ii.</VAL></PARAM>
 <PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>bavlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
 <DELIVERY_DATE>0</DELIVERY_DATE>
 <GTIN>8586029951797</GTIN>
@@ -3956,7 +3959,7 @@
 <PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>INT</VAL></PARAM>
 <PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>b&amp;w chocolate</VAL></PARAM>
 <PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
-<DELIVERY_DATE>0</DELIVERY_DATE>
+<DELIVERY_DATE>5</DELIVERY_DATE>
 </SHOPITEM>
 <SHOPITEM>
 <ITEM_ID>ZV-MER-EUC-S</ITEM_ID>
