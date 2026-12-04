@@ -924,10 +924,38 @@
 <PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>M</VAL></PARAM>
 <PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>rose</VAL></PARAM>
 <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>merino vlna</VAL></PARAM>
-<DELIVERY_DATE>3</DELIVERY_DATE>
+<DELIVERY_DATE>0</DELIVERY_DATE>
 <DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
 <DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
 <EAN>0745314676489</EAN>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>CV-MER-ROSE-S</ITEM_ID>
+<ITEMGROUP_ID>CV-MER-ROSE</ITEMGROUP_ID>
+<PRODUCTNAME>Vačice Celoročný merino spací vak - Rose - 2.5 TOG - veľkosť S</PRODUCTNAME>
+<PRODUCT>Vačice Celoročný merino spací vak - Rose - 2.5 TOG - veľkosť S</PRODUCT>
+<DESCRIPTION><![CDATA[| Čo nie je skladom, ušijeme do 3 dní | Bábätko sa v noci neodkryje, nepotí sa ani nemrzne. Merino udrží stálu teplotu, takže spí pokojnejšie v bežne vykúrenej izbe po celý rok.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/celorocny-merino-spaci-vak-rose/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=S</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/celorocny-merino-spaci-vak-rose-706.jpg?ft=1795685113&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/cv_rose_pd-.jpg?ft=1788432046&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/cv_rose_zd-.jpg?ft=1788432075&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08354.jpg?ft=1777370178&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/img_8124_11zon.jpg?ft=1773915230&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/img_8874_11zon.jpg?ft=1773915236&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/img_8870_11zon.jpg?ft=1773915235&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/img_8827_11zon.jpg?ft=1773915234&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/img_8170_11zon.jpg?ft=1773915230&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/img_8253_11zon.jpg?ft=1773915230&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>145.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Heureka.sk | Detský tovar | Vybavenie detskej izby | Detské spacie vaky a zavinovačky</CATEGORYTEXT>
+<PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>S</VAL></PARAM>
+<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>rose</VAL></PARAM>
+<PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>merino vlna</VAL></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+<DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
+<DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
+<EAN>0745314676472</EAN>
 </SHOPITEM>
 <SHOPITEM>
 <ITEM_ID>CV-MER-ROSE-XL</ITEM_ID>
@@ -982,6 +1010,84 @@
 <DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
 <DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
 <EAN>8586029951063</EAN>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>CV-MER-RUZ-L</ITEM_ID>
+<ITEMGROUP_ID>CV-MER-RUZ</ITEMGROUP_ID>
+<PRODUCTNAME>Vačice Celoročný merino spací vak - ružový - 1.5 - 2 TOG - veľkosť L</PRODUCTNAME>
+<PRODUCT>Vačice Celoročný merino spací vak - ružový - 1.5 - 2 TOG - veľkosť L</PRODUCT>
+<DESCRIPTION><![CDATA[Bábätko sa v noci neodkryje, nepotí sa ani nemrzne. Merino udrží stálu teplotu, takže spí pokojnejšie v bežne vykúrenej izbe po celý rok.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/celorocny-merino-spaci-vak-ruzovy/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=L</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/celorocny-merino-spaci-vak-ruzovy-725.jpg?ft=1788432120&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/cv_ruzovy_zd-.jpg?ft=1788432140&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/6961f59e8168ea436da84e1795be476df.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/78f3c236f52c21c7337c151b88915907e.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/2278e133122ff829e7758cd4797c05487.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/38527589577dd9a0dd8124b17ca00a61c.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/4b15f5cce7a26d8acf13804ddaef2f286.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/51c180c6a359c8bbe6809f29534999b8a.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>164.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Heureka.sk | Detský tovar | Vybavenie detskej izby | Detské spacie vaky a zavinovačky</CATEGORYTEXT>
+<PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>L</VAL></PARAM>
+<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>ružový</VAL></PARAM>
+<PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>bavlna</VAL></PARAM>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
+<DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
+<EAN>8586029951056</EAN>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>CV-MER-RUZ-S</ITEM_ID>
+<ITEMGROUP_ID>CV-MER-RUZ</ITEMGROUP_ID>
+<PRODUCTNAME>Vačice Celoročný merino spací vak - ružový - 1.5 - 2 TOG - veľkosť S</PRODUCTNAME>
+<PRODUCT>Vačice Celoročný merino spací vak - ružový - 1.5 - 2 TOG - veľkosť S</PRODUCT>
+<DESCRIPTION><![CDATA[Bábätko sa v noci neodkryje, nepotí sa ani nemrzne. Merino udrží stálu teplotu, takže spí pokojnejšie v bežne vykúrenej izbe po celý rok.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/celorocny-merino-spaci-vak-ruzovy/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=S</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/celorocny-merino-spaci-vak-ruzovy-725.jpg?ft=1788432120&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/cv_ruzovy_zd-.jpg?ft=1788432140&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/6961f59e8168ea436da84e1795be476df.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/78f3c236f52c21c7337c151b88915907e.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/2278e133122ff829e7758cd4797c05487.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/38527589577dd9a0dd8124b17ca00a61c.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/4b15f5cce7a26d8acf13804ddaef2f286.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/51c180c6a359c8bbe6809f29534999b8a.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>134.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Heureka.sk | Detský tovar | Vybavenie detskej izby | Detské spacie vaky a zavinovačky</CATEGORYTEXT>
+<PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>S</VAL></PARAM>
+<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>ružový</VAL></PARAM>
+<PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>bavlna</VAL></PARAM>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
+<DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
+<EAN>8586029951070</EAN>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>CV-MER-RUZ-XL</ITEM_ID>
+<ITEMGROUP_ID>CV-MER-RUZ</ITEMGROUP_ID>
+<PRODUCTNAME>Vačice Celoročný merino spací vak - ružový - 1.5 - 2 TOG - veľkosť XL</PRODUCTNAME>
+<PRODUCT>Vačice Celoročný merino spací vak - ružový - 1.5 - 2 TOG - veľkosť XL</PRODUCT>
+<DESCRIPTION><![CDATA[Bábätko sa v noci neodkryje, nepotí sa ani nemrzne. Merino udrží stálu teplotu, takže spí pokojnejšie v bežne vykúrenej izbe po celý rok.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/celorocny-merino-spaci-vak-ruzovy/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=XL</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/celorocny-merino-spaci-vak-ruzovy-725.jpg?ft=1788432120&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/cv_ruzovy_zd-.jpg?ft=1788432140&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/6961f59e8168ea436da84e1795be476df.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/78f3c236f52c21c7337c151b88915907e.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/2278e133122ff829e7758cd4797c05487.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/38527589577dd9a0dd8124b17ca00a61c.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/4b15f5cce7a26d8acf13804ddaef2f286.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/51c180c6a359c8bbe6809f29534999b8a.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>179.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Heureka.sk | Detský tovar | Vybavenie detskej izby | Detské spacie vaky a zavinovačky</CATEGORYTEXT>
+<PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>XL</VAL></PARAM>
+<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>ružový</VAL></PARAM>
+<PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>bavlna</VAL></PARAM>
+<DELIVERY_DATE>3</DELIVERY_DATE>
+<DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
+<DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
+<EAN>8586029951087</EAN>
 </SHOPITEM>
 <SHOPITEM>
 <ITEM_ID>CV-MER-SNOW-S</ITEM_ID>
