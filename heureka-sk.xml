@@ -581,7 +581,7 @@
 <CATEGORYTEXT>Heureka.sk | Detský tovar | Vybavenie detskej izby | Detské spacie vaky a zavinovačky</CATEGORYTEXT>
 <PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>S</VAL></PARAM>
 <PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>merino vlna</VAL></PARAM>
-<DELIVERY_DATE>0</DELIVERY_DATE>
+<DELIVERY_DATE>3</DELIVERY_DATE>
 <DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
 <DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
 <EAN>8586029950790</EAN>
@@ -1316,26 +1316,6 @@
 <DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
 <DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
 <EAN>0745314676175</EAN>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>CV-MER-WSTONE-M</ITEM_ID>
-<ITEMGROUP_ID>CV-MER-WSTONE</ITEMGROUP_ID>
-<PRODUCTNAME>Vačice Celoročný merino spací vak - White Stone - 2.5 TOG - veľkosť M</PRODUCTNAME>
-<PRODUCT>Vačice Celoročný merino spací vak - White Stone - 2.5 TOG - veľkosť M</PRODUCT>
-<DESCRIPTION><![CDATA[Bábätko sa v noci neodkryje, nepotí sa ani nemrzne. Merino udrží stálu teplotu, takže spí pokojnejšie v bežne vykúrenej izbe po celý rok.]]></DESCRIPTION>
-<URL>https://www.vacice.sk/celorocny-merino-spaci-vak-white-stone/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=M</URL>
-<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/celorocny-merino-spaci-vak-white-stone-957.jpg?ft=1790055721&amp;nwtrmrk=1</IMGURL>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/cv_whitestone_zd.jpg?ft=1790055725&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<PRICE_VAT>160.00</PRICE_VAT>
-<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
-<CATEGORYTEXT>Heureka.sk | Detský tovar | Vybavenie detskej izby | Detské spacie vaky a zavinovačky</CATEGORYTEXT>
-<PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>M</VAL></PARAM>
-<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>white stone</VAL></PARAM>
-<PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>bavlna</VAL></PARAM>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
-<DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
-<EAN>8586029951193</EAN>
 </SHOPITEM>
 <SHOPITEM>
 <ITEM_ID>CV-MER-WSTONE-L</ITEM_ID>
@@ -4765,32 +4745,6 @@
 <EAN>8586029952435</EAN>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>DET-SET-CEL-RUZOV-116</ITEM_ID>
-<ITEMGROUP_ID>DET-SET-CEL-RUZOV</ITEMGROUP_ID>
-<PRODUCTNAME>Vačice Zvýhodnený merino set/pyžamko - CELOROČNÉ - Ružová - veľkosť 116</PRODUCTNAME>
-<PRODUCT>Vačice Zvýhodnený merino set/pyžamko - CELOROČNÉ - Ružová - veľkosť 116</PRODUCT>
-<DESCRIPTION><![CDATA[Ružový merino set zo 100 % merino vlny na celoročné nosenie – ideálny ako pyžamko, domáce oblečenie alebo prvá vrstva. Poskytuje tepelný komfort bez prehrievania, je priedušný a účinne odvádza vlhkosť, čím udržiava pokožku dieťaťa v suchu. Vďaka predĺženému strihu ho môžete využívať dlhšie než jednu sezónu.]]></DESCRIPTION>
-<URL>https://www.vacice.sk/zvyhodneny-merino-set-pyzamko-celorocne/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=116</URL>
-<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/zvyhodneny-merino-set-pyzamko-celorocne-721.jpg?ft=1795461964&amp;nwtrmrk=1</IMGURL>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08642-pozadie.jpg?ft=1795461956&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08645-pozadie.jpg?ft=1795461957&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08644_47-pozadie.jpg?ft=1795461956&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08646_57-pozadie.jpg?ft=1795461957&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/56b27afef8fc671335f25cd0e1adc5a95.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/344d98010fc0c5ddab5751eb547822807.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/69daea7ac30bfb271d9010ae063f01209.jpeg?ft=1705909914&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<PRICE_VAT>81.00</PRICE_VAT>
-<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
-<CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Detské oblečenie | Detská nočná bielizeň a župany | Detské pyžamá</CATEGORYTEXT>
-<PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>116</VAL></PARAM>
-<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>ružová</VAL></PARAM>
-<PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>merino vlna</VAL></PARAM>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
-<DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
-<EAN>8586029952428</EAN>
-</SHOPITEM>
-<SHOPITEM>
 <ITEM_ID>DET-SET-CEL-TAUP-128</ITEM_ID>
 <ITEMGROUP_ID>DET-SET-CEL-TAUP</ITEMGROUP_ID>
 <PRODUCTNAME>Vačice Zvýhodnený merino set/pyžamko - CELOROČNÉ - Taupe (hnedá) - veľkosť 128</PRODUCTNAME>
@@ -4862,29 +4816,5 @@
 <DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
 <DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
 <EAN>8586029952503</EAN>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>DET-SET-TEN-STO-128</ITEM_ID>
-<ITEMGROUP_ID>DET-SET-TEN-STO</ITEMGROUP_ID>
-<PRODUCTNAME>Vačice Zvýhodnený merino set/pyžamko - Merino-Tencel - Stone - veľkosť 128</PRODUCTNAME>
-<PRODUCT>Vačice Zvýhodnený merino set/pyžamko - Merino-Tencel - Stone - veľkosť 128</PRODUCT>
-<DESCRIPTION><![CDATA[Mäkučký šedý merino set z jemného mixu merina a tencelu na celoročné nosenie – ideálny ako pyžamko, domáce oblečenie alebo prvá vrstva. Poskytuje tepelný komfort bez prehrievania, je priedušný a účinne odvádza vlhkosť, čím udržiava pokožku dieťaťa v suchu. Vďaka predĺženému strihu ho môžete využívať dlhšie než]]></DESCRIPTION>
-<URL>https://www.vacice.sk/zvyhodneny-merino-set-pyzamko-merino-tencel-stone/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=128</URL>
-<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/zvyhodneny-merino-set-pyzamko-merino-tencel-stone-872.jpg?ft=1795462088&amp;nwtrmrk=1</IMGURL>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08652-pozadie.jpg?ft=1795462079&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08654-pozadie.jpg?ft=1795462079&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08653-pozadie.jpg?ft=1795462079&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08655-pozadie.jpg?ft=1795462079&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<PRICE_VAT>81.00</PRICE_VAT>
-<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
-<CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Detské oblečenie | Detská nočná bielizeň a župany | Detské pyžamá</CATEGORYTEXT>
-<PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>128</VAL></PARAM>
-<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>stone</VAL></PARAM>
-<PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>merino vlna</VAL></PARAM>
-<PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>lyocell</VAL></PARAM>
-<DELIVERY_DATE>3</DELIVERY_DATE>
-<DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
-<DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
-<EAN>8586029952510</EAN>
 </SHOPITEM>
 </SHOP>
