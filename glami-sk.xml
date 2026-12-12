@@ -1491,6 +1491,31 @@
 <GTIN>8586029951346</GTIN>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>DAM-DSET-MERL-XL</ITEM_ID>
+<ITEMGROUP_ID>DAM-DSET-MERL</ITEMGROUP_ID>
+<PRODUCTNAME>Dámsky set s dlhými nohavicami - Merlot</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Potrebujete sa cítiť elegantne a zároveň pohodlne doma, na ihrisku, v práci, či na nákupoch? Máme novú edíciu dámskych setov. Pre pohodlné nosenie či na doma, či na von. Voľný vzdušný strih, ktorý decentne zakryje čo má zakryť, s gumičkou v páse a s decentnou výšivkou. Veľkosti od XS - XL. Ušité u nás v dielničke.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/damsky-set-s-dlhymi-nohavicami-merlot/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/damsky-set-s-dlhymi-nohavicami-merlot-963.jpg?ft=1795683081&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/damsky-set-s-dlhymi-nohavicami-merlot-963.jpg?ft=1795683091&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dtric_merlot_pd.jpg?ft=1790070237&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dtric_merlot_zd.jpg?ft=1790070236&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dgate_merlot_pd.jpg?ft=1790070239&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dgate_merlot_zd.jpg?ft=1790070236&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/merlot-set-detail.jpg?ft=1795683089&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/tri-sety_36.jpg?ft=1795683110&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>99.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Dámske oblečenie a obuv | Dámske oblečenie | Dámska nočná bielizeň | Dámske pyžamá | Dámske pyžamá s dlhými nohavicami</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>XL</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>INT</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>merlot</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>bavlna</VAL><PERCENTAGE>60%</PERCENTAGE></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>polyester</VAL><PERCENTAGE>40%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>5</DELIVERY_DATE>
+<GTIN>8586029951438</GTIN>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>DAM-DSET-ROSE-L</ITEM_ID>
 <ITEMGROUP_ID>DAM-DSET-ROSE</ITEMGROUP_ID>
 <PRODUCTNAME>Dámsky set s dlhými nohavicami - Rose</PRODUCTNAME>
@@ -3311,6 +3336,125 @@
 <GTIN>8586029953159</GTIN>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>KOS-MER-MEL-56</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-MEL</ITEMGROUP_ID>
+<PRODUCTNAME>Nočná košieľka - 100% merino - melange</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Mäkučká melírovaná nočná košieľka s dlhými rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-melange/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-melange-978.jpg?ft=1796989435&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/kosmer_melange_zd-%281%29.jpg?ft=1796989438&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>47.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>56</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>melange</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>KOS-MER-MEL-68</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-MEL</ITEMGROUP_ID>
+<PRODUCTNAME>Nočná košieľka - 100% merino - melange</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Mäkučká melírovaná nočná košieľka s dlhými rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-melange/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-melange-978.jpg?ft=1796989435&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/kosmer_melange_zd-%281%29.jpg?ft=1796989438&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>51.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>68</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>melange</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>KOS-MER-MEL-80</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-MEL</ITEMGROUP_ID>
+<PRODUCTNAME>Nočná košieľka - 100% merino - melange</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Mäkučká melírovaná nočná košieľka s dlhými rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-melange/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-melange-978.jpg?ft=1796989435&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/kosmer_melange_zd-%281%29.jpg?ft=1796989438&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>51.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>80</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>melange</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>KOS-MER-MEL-92</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-MEL</ITEMGROUP_ID>
+<PRODUCTNAME>Nočná košieľka - 100% merino - melange</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Mäkučká melírovaná nočná košieľka s dlhými rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-melange/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-melange-978.jpg?ft=1796989435&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/kosmer_melange_zd-%281%29.jpg?ft=1796989438&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>55.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>92</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>melange</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>KOS-MER-MEL-104</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-MEL</ITEMGROUP_ID>
+<PRODUCTNAME>Nočná košieľka - 100% merino - melange</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Mäkučká melírovaná nočná košieľka s dlhými rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-melange/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-melange-978.jpg?ft=1796989435&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/kosmer_melange_zd-%281%29.jpg?ft=1796989438&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>55.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>104</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>melange</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>KOS-MER-MEL-116</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-MEL</ITEMGROUP_ID>
+<PRODUCTNAME>Nočná košieľka - 100% merino - melange</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Mäkučká melírovaná nočná košieľka s dlhými rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-melange/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-melange-978.jpg?ft=1796989435&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/kosmer_melange_zd-%281%29.jpg?ft=1796989438&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>55.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>116</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>melange</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>KOS-MER-MEL-128</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-MEL</ITEMGROUP_ID>
+<PRODUCTNAME>Nočná košieľka - 100% merino - melange</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Mäkučká melírovaná nočná košieľka s dlhými rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-melange/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-melange-978.jpg?ft=1796989435&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/kosmer_melange_zd-%281%29.jpg?ft=1796989438&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>55.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>128</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>melange</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>KOS-MER-RUZOV-56</ITEM_ID>
 <ITEMGROUP_ID>KOS-MER-RUZOV</ITEMGROUP_ID>
 <PRODUCTNAME>Nočná košieľka - 100% merino - ružová</PRODUCTNAME>
@@ -3451,6 +3595,125 @@
 <PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
 <DELIVERY_DATE>0</DELIVERY_DATE>
 <GTIN>8586029953258</GTIN>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>KOS-MER-ZEL-56</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-ZEL</ITEMGROUP_ID>
+<PRODUCTNAME>Nočná košieľka - 100% merino - zelená</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Mäkučká zelená nočná košieľka s dlhými rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-zelena/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-zelena-977.jpg?ft=1796989384&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/kos_mer_mentol_zd-%281%29_63.jpg?ft=1796989412&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>47.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>56</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>zelená</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>KOS-MER-ZEL-68</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-ZEL</ITEMGROUP_ID>
+<PRODUCTNAME>Nočná košieľka - 100% merino - zelená</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Mäkučká zelená nočná košieľka s dlhými rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-zelena/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-zelena-977.jpg?ft=1796989384&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/kos_mer_mentol_zd-%281%29_63.jpg?ft=1796989412&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>51.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>68</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>zelená</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>KOS-MER-ZEL-80</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-ZEL</ITEMGROUP_ID>
+<PRODUCTNAME>Nočná košieľka - 100% merino - zelená</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Mäkučká zelená nočná košieľka s dlhými rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-zelena/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-zelena-977.jpg?ft=1796989384&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/kos_mer_mentol_zd-%281%29_63.jpg?ft=1796989412&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>51.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>80</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>zelená</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>KOS-MER-ZEL-92</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-ZEL</ITEMGROUP_ID>
+<PRODUCTNAME>Nočná košieľka - 100% merino - zelená</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Mäkučká zelená nočná košieľka s dlhými rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-zelena/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-zelena-977.jpg?ft=1796989384&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/kos_mer_mentol_zd-%281%29_63.jpg?ft=1796989412&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>55.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>92</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>zelená</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>KOS-MER-ZEL-104</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-ZEL</ITEMGROUP_ID>
+<PRODUCTNAME>Nočná košieľka - 100% merino - zelená</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Mäkučká zelená nočná košieľka s dlhými rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-zelena/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-zelena-977.jpg?ft=1796989384&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/kos_mer_mentol_zd-%281%29_63.jpg?ft=1796989412&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>55.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>104</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>zelená</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>KOS-MER-ZEL-116</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-ZEL</ITEMGROUP_ID>
+<PRODUCTNAME>Nočná košieľka - 100% merino - zelená</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Mäkučká zelená nočná košieľka s dlhými rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-zelena/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-zelena-977.jpg?ft=1796989384&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/kos_mer_mentol_zd-%281%29_63.jpg?ft=1796989412&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>55.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>116</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>zelená</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>KOS-MER-ZEL-128</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-ZEL</ITEMGROUP_ID>
+<PRODUCTNAME>Nočná košieľka - 100% merino - zelená</PRODUCTNAME>
+<DESCRIPTION><![CDATA[Mäkučká zelená nočná košieľka s dlhými rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-zelena/</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-zelena-977.jpg?ft=1796989384&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/kos_mer_mentol_zd-%281%29_63.jpg?ft=1796989412&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>55.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
+<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>128</VAL></PARAM>
+<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
+<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>zelená</VAL></PARAM>
+<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
 </SHOPITEM>
 <SHOPITEM>
 <ITEM_ID>KOS-MER-ZIM-MODR-116</ITEM_ID>
