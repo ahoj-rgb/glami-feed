@@ -1541,32 +1541,6 @@
 <GTIN>8586029951346</GTIN>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>DAM-DSET-ROSE-L</ITEM_ID>
-<ITEMGROUP_ID>DAM-DSET-ROSE</ITEMGROUP_ID>
-<PRODUCTNAME>Dámsky set s dlhými nohavicami - Rose</PRODUCTNAME>
-<DESCRIPTION><![CDATA[Potrebujete sa cítiť elegantne a zároveň pohodlne doma, na ihrisku, v práci, či na nákupoch? Máme limitovanú edíciu dámskych setov. Pre pohodlné nosenie či na doma, či na von. Voľný vzdušný strih, ktorý decentne zakryje čo má zakryť, s gumičkou v páse a s decentnou výšivkou. Veľkosti od XS - XL. Ušité u nás v d]]></DESCRIPTION>
-<URL>https://www.vacice.sk/damsky-set-s-dlhymi-nohavicami-rose/</URL>
-<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/damsky-set-s-dlhymi-nohavicami-rose-907.jpg?ft=1795684702&amp;nwtrmrk=1</IMGURL>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08516.jpg?ft=1777371718&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08524.jpg?ft=1777371716&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08522.jpg?ft=1777371716&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08525.jpg?ft=1777371716&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08520.jpg?ft=1777371718&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/img_8463_11zon_19.jpg?ft=1773914841&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/img_8497_11zon_31.jpg?ft=1773914840&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/img_8599_11zon_96.jpg?ft=1773914841&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/img_8633_11zon_18.jpg?ft=1773914843&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<PRICE_VAT>99.00</PRICE_VAT>
-<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
-<CATEGORYTEXT>Glami.sk | Dámske oblečenie a obuv | Dámske oblečenie | Dámska nočná bielizeň | Dámske pyžamá | Dámske pyžamá s dlhými nohavicami</CATEGORYTEXT>
-<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>L</VAL></PARAM>
-<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>INT</VAL></PARAM>
-<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>rose</VAL></PARAM>
-<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>bavlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
-<DELIVERY_DATE>5</DELIVERY_DATE>
-<GTIN>8586029951452</GTIN>
-</SHOPITEM>
-<SHOPITEM>
 <ITEM_ID>DAM-DSET-ROSE-S</ITEM_ID>
 <ITEMGROUP_ID>DAM-DSET-ROSE</ITEMGROUP_ID>
 <PRODUCTNAME>Dámsky set s dlhými nohavicami - Rose</PRODUCTNAME>
@@ -1792,35 +1766,6 @@
 <PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>polyester</VAL><PERCENTAGE>10%</PERCENTAGE></PARAM>
 <DELIVERY_DATE>0</DELIVERY_DATE>
 <GTIN>8586029951551</GTIN>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>DAM-DSET-WSAND-M</ITEM_ID>
-<ITEMGROUP_ID>DAM-DSET-WSAND</ITEMGROUP_ID>
-<PRODUCTNAME>Dámsky set s dlhými nohavicami - Wool Sand</PRODUCTNAME>
-<DESCRIPTION><![CDATA[Potrebujete sa cítiť elegantne a zároveň pohodlne doma, na ihrisku, v práci, či na nákupoch? Pre pohodlné nosenie na doma, či na von. Voľný vzdušný strih, ktorý decentne zakryje čo má zakryť, s makkou gumičkou v páse a s decentnou výšivkou. Veľkosti od XS - XL. Ušité u nás v dielničke.]]></DESCRIPTION>
-<URL>https://www.vacice.sk/damsky-set-s-dlhymi-nohavicami-wool-sand/</URL>
-<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/damsky-set-s-dlhymi-nohavicami-wool-sand-906.jpg?ft=1773916062&amp;nwtrmrk=1</IMGURL>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08530.jpg?ft=1777372195&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08536.jpg?ft=1777372192&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08534.jpg?ft=1777372194&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08538.jpg?ft=1777372193&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08539.jpg?ft=1777372193&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc08531.jpg?ft=1777372195&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/img_7886_11zon.jpg?ft=1773916075&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/img_7870_11zon.jpg?ft=1773916074&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/img_7897_11zon.jpg?ft=1773916074&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<PRICE_VAT>99.00</PRICE_VAT>
-<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
-<CATEGORYTEXT>Glami.sk | Dámske oblečenie a obuv | Dámske oblečenie | Dámska nočná bielizeň | Dámske pyžamá | Dámske pyžamá s dlhými nohavicami</CATEGORYTEXT>
-<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>M</VAL></PARAM>
-<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>INT</VAL></PARAM>
-<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>wool sand</VAL></PARAM>
-<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>bavlna</VAL><PERCENTAGE>45%</PERCENTAGE></PARAM>
-<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>viskóza</VAL><PERCENTAGE>33%</PERCENTAGE></PARAM>
-<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>vlna</VAL><PERCENTAGE>12%</PERCENTAGE></PARAM>
-<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>polyester</VAL><PERCENTAGE>10%</PERCENTAGE></PARAM>
-<DELIVERY_DATE>5</DELIVERY_DATE>
-<GTIN>8586029951568</GTIN>
 </SHOPITEM>
 <SHOPITEM>
 <ITEM_ID>DAM-DSET-WSAND-XL</ITEM_ID>
