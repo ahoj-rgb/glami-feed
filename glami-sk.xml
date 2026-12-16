@@ -2442,28 +2442,6 @@
 <GTIN>8586029954163</GTIN>
 </SHOPITEM>
 <SHOPITEM>
-<ITEM_ID>DET-BAG-KREM-56</ITEM_ID>
-<ITEMGROUP_ID>DET-BAG-KREM</ITEMGROUP_ID>
-<PRODUCTNAME>Detské merino spoďáre - BAGGY - Krémové</PRODUCTNAME>
-<DESCRIPTION><![CDATA[Spoďáre zo 100% merina v celoročnej gramáži.Perfektný doplnok k nočným košieľkam. Pre bábätká v dvojveľkostiach od 44-110 (aj pre predčasniatka).]]></DESCRIPTION>
-<URL>https://www.vacice.sk/detske-merino-spodare-baggy-kremove/</URL>
-<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/detske-merino-spodare-baggy-kremove-678.jpeg?ft=1705909907&amp;nwtrmrk=1</IMGURL>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/15cde61e7514ffd1f66598618ce1a09d4.jpeg?ft=1705909907&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/299392573ef831242d1ab78f4ba5e3d42.jpeg?ft=1705909907&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/3bdfc47fcd050f262ea07dc4e3b35db03.jpeg?ft=1705909907&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/434e7763f91cfb4e05bb7f270a6c863cf.jpeg?ft=1705909907&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/543f52433f6587852ef11a995070c7f2d.jpeg?ft=1705909907&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<PRICE_VAT>29.00</PRICE_VAT>
-<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
-<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nohavice</CATEGORYTEXT>
-<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>56</VAL></PARAM>
-<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
-<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>krémové</VAL></PARAM>
-<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
-<DELIVERY_DATE>5</DELIVERY_DATE>
-<GTIN>8586029952077</GTIN>
-</SHOPITEM>
-<SHOPITEM>
 <ITEM_ID>DET-BAG-RUZ0V-56</ITEM_ID>
 <ITEMGROUP_ID>DET-BAG-RUZ0V</ITEMGROUP_ID>
 <PRODUCTNAME>Detské merino spoďáre - BAGGY - Ružové</PRODUCTNAME>
@@ -4542,26 +4520,6 @@
 <PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
 <DELIVERY_DATE>0</DELIVERY_DATE>
 <GTIN>8586029952534</GTIN>
-</SHOPITEM>
-<SHOPITEM>
-<ITEM_ID>DET-SET-ZIM-KREM-128</ITEM_ID>
-<ITEMGROUP_ID>DET-SET-ZIM-KREM</ITEMGROUP_ID>
-<PRODUCTNAME>Zvýhodnený merino set / pyžamko - ZIMNÉ - Krémové</PRODUCTNAME>
-<DESCRIPTION><![CDATA[Krémový merino set zo 100 % merino vlny v zimnej gramáži (cca 250 g/m²) je ideálny na chladné dni– ako teplé pyžamko alebo pohodlné domáce oblečenie. Poskytuje výnimočné teplo bez prehrievania, je priedušný a odvádza vlhkosť, čím udržiava pokožku dieťaťa v suchu. Vďaka predĺženému strihu ho dieťa využije dlhšie]]></DESCRIPTION>
-<URL>https://www.vacice.sk/zvyhodneny-merino-set-pyzamko-zimne-kremove/</URL>
-<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/zvyhodneny-merino-set-pyzamko-zimne-kremove-818.jpg?ft=1733405875&amp;nwtrmrk=1</IMGURL>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc00888_80.jpg?ft=1770810374&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/14b8e970c3b0f26aa6ae6078a1eaae1d7.jpeg?ft=1705909909&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/3dae96fbb711844a7fe4f18183e505535.jpeg?ft=1705909909&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
-<PRICE_VAT>79.00</PRICE_VAT>
-<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
-<CATEGORYTEXT>Glami.sk | Detské oblečenie a obuv | Detské oblečenie | Oblečenie pre bábätká | Baby nočné prádlo</CATEGORYTEXT>
-<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>128</VAL></PARAM>
-<PARAM><PARAM_NAME>size_system</PARAM_NAME><VAL>EU</VAL></PARAM>
-<PARAM><PARAM_NAME>farba</PARAM_NAME><VAL>krémové</VAL></PARAM>
-<PARAM><PARAM_NAME>materiál</PARAM_NAME><VAL>merino vlna</VAL><PERCENTAGE>100%</PERCENTAGE></PARAM>
-<DELIVERY_DATE>5</DELIVERY_DATE>
-<GTIN>8586029952558</GTIN>
 </SHOPITEM>
 <SHOPITEM>
 <ITEM_ID>DET-SET-CEL-RUZOV-128</ITEM_ID>
