@@ -1293,6 +1293,26 @@
 <EAN>0745314676175</EAN>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>CV-MER-WSTONE-M</ITEM_ID>
+<ITEMGROUP_ID>CV-MER-WSTONE</ITEMGROUP_ID>
+<PRODUCTNAME>Vačice Celoročný merino spací vak - White Stone - 2.5 TOG - veľkosť M</PRODUCTNAME>
+<PRODUCT>Vačice Celoročný merino spací vak - White Stone - 2.5 TOG - veľkosť M</PRODUCT>
+<DESCRIPTION><![CDATA[Bábätko sa v noci neodkryje, nepotí sa ani nemrzne. Merino udrží stálu teplotu, takže spí pokojnejšie v bežne vykúrenej izbe po celý rok.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/celorocny-merino-spaci-vak-white-stone/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=M</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/celorocny-merino-spaci-vak-white-stone-957.jpg?ft=1790055721&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/cv_whitestone_zd.jpg?ft=1790055725&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>160.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Heureka.sk | Detský tovar | Vybavenie detskej izby | Detské spacie vaky a zavinovačky</CATEGORYTEXT>
+<PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>M</VAL></PARAM>
+<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>white stone</VAL></PARAM>
+<PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>bavlna</VAL></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+<DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
+<DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
+<EAN>8586029951193</EAN>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>CV-MER-WSTONE-L</ITEM_ID>
 <ITEMGROUP_ID>CV-MER-WSTONE</ITEMGROUP_ID>
 <PRODUCTNAME>Vačice Celoročný merino spací vak - White Stone - 2.5 TOG - veľkosť L</PRODUCTNAME>
@@ -3218,6 +3238,29 @@
 <EAN>8586029953562</EAN>
 </SHOPITEM>
 <SHOPITEM>
+<ITEM_ID>LV-MER-ZLTA-S</ITEM_ID>
+<ITEMGROUP_ID>LV-MER-ZLTA</ITEMGROUP_ID>
+<PRODUCTNAME>Vačice Letný merino spací vak - Retro žltý - 0.5 - 1.0 TOG - veľkosť S</PRODUCTNAME>
+<PRODUCT>Vačice Letný merino spací vak - Retro žltý - 0.5 - 1.0 TOG - veľkosť S</PRODUCT>
+<DESCRIPTION><![CDATA[Ani v teplej noci sa bábätko nepotí a nemusíte ho prikrývať. Ľahké merino odvádza vlhkosť, takže spí pokojne aj v lete.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/merino-letny-spaci-vak-retro-zlty/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=S</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/merino-letny-spaci-vak-retro-zlty-933.jpg?ft=1776682150&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/lv-zlty_pd.jpg.jpg?ft=1776842599&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/lv-zd.jpg_25.jpg?ft=1776842599&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc09260.jpg?ft=1776406273&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc09278.jpg?ft=1776406274&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>119.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Heureka.sk | Detský tovar | Vybavenie detskej izby | Detské spacie vaky a zavinovačky</CATEGORYTEXT>
+<PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>S</VAL></PARAM>
+<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>retro žltý</VAL></PARAM>
+<PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>merino vlna</VAL></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+<DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
+<DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
+<EAN>8586029953586</EAN>
+</SHOPITEM>
+<SHOPITEM>
 <ITEM_ID>LV-MER-ZLTA-XL</ITEM_ID>
 <ITEMGROUP_ID>LV-MER-ZLTA</ITEMGROUP_ID>
 <PRODUCTNAME>Vačice Letný merino spací vak - Retro žltý - 0.5 - 1.0 TOG - veľkosť XL</PRODUCTNAME>
@@ -3545,6 +3588,29 @@
 <DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
 <DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
 <EAN>8586029953159</EAN>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>KOS-MER-KREM-KR-92</ITEM_ID>
+<ITEMGROUP_ID>KOS-MER-KREM-KR</ITEMGROUP_ID>
+<PRODUCTNAME>Vačice Nočná košieľka - 100% merino - krémová - KR - veľkosť 92</PRODUCTNAME>
+<PRODUCT>Vačice Nočná košieľka - 100% merino - krémová - KR - veľkosť 92</PRODUCT>
+<DESCRIPTION><![CDATA[Mäkučká krémová nočná košieľka s krátkymi rukávmi zo 100 % merino vlny je ideálna na pohodlný a kvalitný spánok vašich detí. Termoregulačná a priedušná merino vlna nezadržiava pot, takže vaše ratolesti budú spinkať v príjemnom suchu a teple počas celého roka. Premyslený strih a praktické cvoky umožňujú jednoduché prebaľovanie]]></DESCRIPTION>
+<URL>https://www.vacice.sk/nocna-kosielka-100-merino-kremova-kr/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=92</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/nocna-kosielka-100-merino-kremova-kr-742.jpg?ft=1733228909&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/dsc00924.jpg?ft=1770810376&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/107959c5f3f38d22933c0d50b7f607434.jpeg?ft=1705909917&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/2f84780909d4c3d6a99cb0ddbcfb6b333.jpeg?ft=1705909917&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/301950557c3b1b73c020c5c7a29daa92c.jpeg?ft=1705909917&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>43.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Heureka.sk | Oblečenie, obuv a doplnky | Detské oblečenie | Detská nočná bielizeň a župany | Detské nočné košieľky</CATEGORYTEXT>
+<PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>92</VAL></PARAM>
+<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>krémová</VAL></PARAM>
+<PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>merino vlna</VAL></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+<DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
+<DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
+<EAN>8586029953166</EAN>
 </SHOPITEM>
 <SHOPITEM>
 <ITEM_ID>KOS-MER-MEL-56</ITEM_ID>
@@ -4579,6 +4645,25 @@
 <DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
 <DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
 <EAN>8586029951285</EAN>
+</SHOPITEM>
+<SHOPITEM>
+<ITEM_ID>CV-NB-EUC-XS</ITEM_ID>
+<ITEMGROUP_ID>CV-NB-EUC</ITEMGROUP_ID>
+<PRODUCTNAME>Vačice TOG 1.5 - 2 - Celoročný novorodenecký merino spací vak - Eucalyptus - veľkosť XS</PRODUCTNAME>
+<PRODUCT>Vačice TOG 1.5 - 2 - Celoročný novorodenecký merino spací vak - Eucalyptus - veľkosť XS</PRODUCT>
+<DESCRIPTION><![CDATA[Novorodenec je v noci v teple bez voľnej perinky a prebalíte ho bez budenia. Jemné merino udrží stálu teplotu.]]></DESCRIPTION>
+<URL>https://www.vacice.sk/celorocny-newborn-novorodenecky-merino-spaci-vak-eucalyptus-tog-1-5-2/?utm_source=heureka&amp;utm_medium=cpc&amp;utm_campaign=heureka-sk&amp;velkost=XS</URL>
+<IMGURL>https://www.vacice.sk/sub/vacice.sk/shop/product/celorocny-newborn-novorodenecky-merino-spaci-vak-eucalyptus-tog-1-5-2-965.jpg?ft=1790355943&amp;nwtrmrk=1</IMGURL>
+<IMGURL_ALTERNATIVE>https://www.vacice.sk/sub/vacice.sk/images/shop-active-images/nb_euk_zd.jpg?ft=1790355829&amp;nwtrmrk=1</IMGURL_ALTERNATIVE>
+<PRICE_VAT>115.00</PRICE_VAT>
+<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>
+<CATEGORYTEXT>Heureka.sk | Detský tovar | Vybavenie detskej izby | Detské spacie vaky a zavinovačky</CATEGORYTEXT>
+<PARAM><PARAM_NAME>Veľkosť</PARAM_NAME><VAL>XS</VAL></PARAM>
+<PARAM><PARAM_NAME>Farba</PARAM_NAME><VAL>eucalyptus</VAL></PARAM>
+<PARAM><PARAM_NAME>Materiál</PARAM_NAME><VAL>bavlna</VAL></PARAM>
+<DELIVERY_DATE>0</DELIVERY_DATE>
+<DELIVERY><DELIVERY_ID>DPD_BOX</DELIVERY_ID><DELIVERY_PRICE>2.60</DELIVERY_PRICE><DELIVERY_PRICE_COD>4.10</DELIVERY_PRICE_COD></DELIVERY>
+<DELIVERY><DELIVERY_ID>DPD</DELIVERY_ID><DELIVERY_PRICE>4.50</DELIVERY_PRICE><DELIVERY_PRICE_COD>6.00</DELIVERY_PRICE_COD></DELIVERY>
 </SHOPITEM>
 <SHOPITEM>
 <ITEM_ID>CV-NB-LSAND-XS</ITEM_ID>
