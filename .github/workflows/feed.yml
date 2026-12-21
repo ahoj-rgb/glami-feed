@@ -18,10 +18,11 @@ jobs:
           python3 glami_feed.py glami-sk.xml
           python3 heureka_feed.py glami-sk.xml heureka-sk.xml
           cp glami-sk.xml glami-sk-v2.xml   # new URL requested by Glami support 18. 12.
+          cp glami-sk.xml glami-sk-v3.xml   # new URL requested by Glami support 21. 12.
       - name: Commit if changed
         run: |
           git config user.name "glami-feed-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add glami-sk.xml glami-sk-v2.xml heureka-sk.xml
+          git add glami-sk.xml glami-sk-v2.xml glami-sk-v3.xml heureka-sk.xml
           git diff --cached --quiet || git commit -m "Aktualizácia feedov Glami a Heureka"
           git push

@@ -49,7 +49,7 @@ RULES = [
 IMG_BLOCK = [  # e-shop images not allowed on Glami (wearing guide drawing, Instagram screenshot, label/logo close-ups)
     "vak_spravna_velkost", "img_7913", "dsc01352-2", "dgd_detail_11zon", "dsc08371", "dsc08390",
     "dsc08485", "dsc08347", "dsc00851", "dsc01467",
-    "img_9789_23",  # Glami support 2. 12.: not a direct product photo
+    "img_9789",  # Glami support 2. + 21. 12.: selfie photo, all copies (img_9789, _23, _27, _82, _88)
 ]
 EXCLUDE = {"CV-MER-CERFOLK", "CV-MER-MODFOLK"}  # Folk-love: user does not list it on marketplaces
 
