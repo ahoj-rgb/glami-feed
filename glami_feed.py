@@ -231,7 +231,7 @@ def main(out):
                  "<PRODUCTNAME>%s</PRODUCTNAME>" % escape(name), "<DESCRIPTION><![CDATA[%s]]></DESCRIPTION>" % desc.replace("]]>", ""),
                  "<URL>%s</URL>" % escape(link)]
             x += ["<IMGURL>%s</IMGURL>" % escape(imgs[0])] + ["<IMGURL_ALTERNATIVE>%s</IMGURL_ALTERNATIVE>" % escape(u) for u in imgs[1:10] if u]
-            x += ["<PRICE_VAT>%.2f</PRICE_VAT>" % pr, "<MANUFACTURER>Vačice Sleepwear</MANUFACTURER>",
+            x += ["<PRICE_VAT>%.2f</PRICE_VAT>" % pr, "<MANUFACTURER>Vačice</MANUFACTURER>",
                   "<CATEGORYTEXT>%s</CATEGORYTEXT>" % escape(cat)]
             if sz:
                 x += ["<PARAM><PARAM_NAME>veľkosť</PARAM_NAME><VAL>%s</VAL></PARAM>" % escape(sz[1]),
